@@ -9,7 +9,7 @@ The Accredible platform lets you automatically create, manage, and distribute di
 
 Digital certificates and badges help maximize the value from your training or certification program. Digital credentials are more accessible and share-able via social media, directing interested viewers back towards your learners’ achievements and your course website. Track recipient engagement to see shares, additional traffic to your webpage. And, allow students to save and print a PDF for their wall at home.
 
-This gem wraps the Accredible API in Ruby for easy integration into projects. The full REST API documentation can be found here: http://docs.accrediblecredentialapi.apiary.io/ 
+This gem wraps the Accredible API in Ruby for easy integration into projects. The full REST API documentation can be found here: https://accrediblecredentialapi.docs.apiary.io/ 
 
 We forked the original by sublimecoder so that we can provide updates without interfering with their active usage. This repository and gem are the officially maintained Ruby wrappers for Accredible.
 
@@ -78,7 +78,6 @@ Accredible::Credential.create(
     references: references)
 
 #updating a credential
-credential = {reciopient: {name: "Updated Name"}}
 Accredible::Credential.update(id:"1234", credential: {name: "new credential name"})
 
 #deleting a credential
@@ -91,7 +90,7 @@ groups = Accredible::Credential.view_all(group_id: "1234", email: "student@examp
 group = 
   {
         "name": "new group",
-        "course_name": "Intro to Prgramming",
+        "course_name": "Intro to Programming",
         "course_description": "Description of course",
         "course_link": "http://www.example.com",
         "language": "en",
